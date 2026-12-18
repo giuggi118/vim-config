@@ -32,3 +32,5 @@ nnoremap <C-b> :Lexplore 25<CR>
 " Ctrl+S salva il file (anche in modalità inserimento)
 nnoremap <C-s> :w<CR>
 inoremap <C-s> <Esc>:w<CR>a
+
+autocmd BufRead,BufNewFile CheatSheetOS.txt set filetype=c
