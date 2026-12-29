@@ -29,8 +29,8 @@ augroup END
 " --- EVIDENZIAZIONE PER CHEATSHEET ---
 augroup cheatsheet_syntax
     autocmd!
-    autocmd BufRead,BufNewFile CSOSC.txt setfiletype c
-    autocmd BufRead,BufNewFile CSOSS.txt setfiletype sh
+    autocmd BufRead,BufNewFile CSOSC.txt set filetype=c
+    autocmd BufRead,BufNewFile CSOSS.txt set filetype=sh
 augroup END
 
 " --- RICERCA ---
